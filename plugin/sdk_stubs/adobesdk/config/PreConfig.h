@@ -1,0 +1,4 @@
+#ifndef __ADOBESDK_CONFIG_PRECONFIG_H__
+#define __ADOBESDK_CONFIG_PRECONFIG_H__
+#endif
+

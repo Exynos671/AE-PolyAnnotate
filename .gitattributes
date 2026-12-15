@@ -1,0 +1,11 @@
+* text=auto
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.sh text eol=lf
+
+*.aex binary
+*.png binary
+*.bin binary
+*.res binary
+*.obj binary

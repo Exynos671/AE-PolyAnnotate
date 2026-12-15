@@ -1,0 +1,19 @@
+# Local build toolchain (~900 MB extracted, fetched by tools\fetch-toolchain.js)
+/toolchain/
+
+# Build intermediates
+/build/
+
+# Test binaries and raw render output
+/test/harness.exe
+/test/probe.exe
+/test/out/*.rgba
+/test/out/log.txt
+/test/out/ae/
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+*.swp
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+#ifndef __ADOBESDK_CONFIG_POSTCONFIG_H__
+#define __ADOBESDK_CONFIG_POSTCONFIG_H__
+#endif
+
